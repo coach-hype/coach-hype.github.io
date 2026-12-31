@@ -5,7 +5,7 @@
 ## For people building with AI agents
 
 - [Antidote Kit](https://sloppyxbaby.com/): Your coding agent forgets your rules. The Antidote Kit keeps them in plain files in your repo, read every session. Works with Cursor, Claude Code, Codex and Copilot.
-- [Antidote Kit Starter](https://github.com/enclave402/antidote-kit-starter): The free starting point: a day-one path and two skills, so your agent stops forgetting your rules.
+- [Antidote Kit Starter](https://github.com/coach-hype/antidote-kit-starter): The free starting point: a day-one path and two skills, so your agent stops forgetting your rules.
 - [Narrative Token SSOT](https://sloppyxbaby.com/continuity-ssot): Keep your story characters the same people from the first picture to the last. A free, MIT-licensed folder of scripts that runs on your own computer.
 
 ## For ADHD and AuDHD adults
